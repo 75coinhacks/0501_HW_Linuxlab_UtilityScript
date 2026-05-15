@@ -1,14 +1,20 @@
-This project is a bash utility script developed as part of the Cloud Foundations course.
-The script simulates a real-world junior systems administrator (JSA) task: organising incoming files, creating a backup location, moving certain files to archive, and generating a final report of all actions taken.
+The script makes folders, makes sample files, copies files to a backup folder, moves files, removes a temp file, and makes a report.
 
-mkdir -p (×2)Creates parent directories silently; no error if folder already exists
-ls -l Long format — shows permissions, owner, size, date
-ls -h Human-readable sizes (KB/MB instead of raw bytes)
-ls -a Shows hidden files (dotfiles) — important for sysadmin audits
-cp -v Verbose copy — prints each filename as it transfers
-mv -v Verbose rename — confirms exactly what moved where
-rm -r Recursive delete — required to remove a directory and its contents
-rm -v Verbose delete — shows each file being removed
+Commands used
+mkdir = creates directories
+touch = creates files
+echo = prints messages and writes into files
+cp = copies files
+mv = moves or renames files
+rm = removes files
+ls = lists directory contents
+pwd = shows current directory
+date = shows current date and time
+cat = shows file contents
+Why use these commands?
+These commands help organize files, make backups, delete files, and can make a report.
 
-Before running script, it must be executable: chmod +x jsa_utility.sh
-To run the shell script: ./jsa_utility.sh# 0501_HW_LinuxLab_UtilityScript
+How to run the script 😊
+Make the script executable:
+
+You can make the script executable with the following command: chmod +x script.sh
